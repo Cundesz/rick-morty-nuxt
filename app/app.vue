@@ -1,12 +1,13 @@
 <template>
   <div class="flex flex-wrap max-w-[1220px] mx-auto">
-      <div v-for="currentCharacter in data.results" class="bg-[#313234] text-white rounded-lg p-4 m-2 w-[300px]">
-        <img :src="currentCharacter.image"/>
-        <h3> {{ currentCharacter.name }}</h3>
-        <p> {{ currentCharacter.status }}</p>
-        <p> {{ currentCharacter.species }}</p>
-        <p> {{ currentCharacter.origin.name }}</p>
-
+      <div v-for="currentCharacter in data.results" class="bg-[#313234] text-white rounded-lg p-[16px] m-2 w-[300px]">
+        <div>
+          <img :src="currentCharacter.image" class="h-[200px] w-[262px] rounded-lg"/>
+          <h3> {{ currentCharacter.name }}</h3>
+          <p> {{ currentCharacter.status }}</p>
+          <p> {{ currentCharacter.species }}</p>
+          <p> {{ currentCharacter.origin.name }}</p>
+        </div>
       </div>
   </div>
       
